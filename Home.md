@@ -1,0 +1,1 @@
+[ci.appveyor.com/project/piccaso/nuggets](https://ci.appveyor.com/project/piccaso/nuggets)
